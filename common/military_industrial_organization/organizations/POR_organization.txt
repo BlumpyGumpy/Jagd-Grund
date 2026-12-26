@@ -105,6 +105,7 @@ POR_ogma_organization = {
 				}
 			}
 			owner = {
+				always = no # focus POR_ogma is not in the mod
 			}
 		}	
 	}	
@@ -135,6 +136,7 @@ POR_ogma_organization_r56 = {
 				}
 			}
 			owner = {
+				always = no # focus POR_ogma is not in the mod
 			}
 		}	
 	}
@@ -349,6 +351,7 @@ POR_ogme_organization = {
 				}
 			}
 			owner = {
+				always = no # focus POR_ogme is not in the mod
 			}
 		}	
 	}
@@ -375,6 +378,7 @@ POR_fma_organization = {
 				}
 			}
 			owner = {
+				always = no # focus POR_portuguese_artillery is not in the mod
 			}
 		}	
 	}

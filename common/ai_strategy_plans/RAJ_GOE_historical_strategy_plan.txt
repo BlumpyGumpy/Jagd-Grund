@@ -1,4 +1,4 @@
-RAJ_historical_goe = {
+RAJ_GOE_historical = {
 	name = "Indian historical plan"
 	desc = ""
 

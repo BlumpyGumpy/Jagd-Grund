@@ -458,7 +458,7 @@ mounted_infantry = {
 		beasts_of_war = {
             category_cavalry = {
                 maximum_speed = 0.5 
-                max_strength = 0.05 
+                max_strength_factor = 0.05 
             }
             recon = {
                 maximum_speed = 0.5

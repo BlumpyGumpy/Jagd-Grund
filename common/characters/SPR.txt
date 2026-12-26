@@ -3,7 +3,6 @@ characters={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPR_niceto_alcala_zamora
 			portraits={
@@ -20,10 +19,7 @@ characters={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPR_niceto_alcala_zamora
 			portraits={
@@ -43,7 +39,6 @@ characters={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPR_jose_diaz
 			portraits={
@@ -60,10 +55,7 @@ characters={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPR_jose_diaz
 			portraits={
@@ -163,7 +155,6 @@ SPR_vicente_rojo_lluch={
         instance = {
             allowed = {
                 has_dlc = "La Resistance"
-
             }
             name=SPR_vicente_rojo_lluch
             portraits={
@@ -173,7 +164,7 @@ SPR_vicente_rojo_lluch={
                 }
             }
             corps_commander={    #matched pre-conversion LaR config
-                traits={ brilliant_strategist infantry_leader infantry_expert commando camouflage_expert engineer trait_mountaineer hill_fighter no_grind cavalry_leader combined_arms_expert trait_engineer adaptable }
+                traits={ brilliant_strategist infantry_leader infantry_expert commando camouflage_expert trait_mountaineer hill_fighter no_grind cavalry_leader combined_arms_expert trait_engineer adaptable }
                 skill=6
                 attack_skill=5
                 defense_skill=8
@@ -184,10 +175,7 @@ SPR_vicente_rojo_lluch={
         }
         instance = {
             allowed = {
-                OR = {
-                    NOT = { has_dlc = "La Resistance" }
-
-                }
+                NOT = { has_dlc = "La Resistance" }
             }
             name="Vicente Rojo Lluch"
             portraits={
@@ -201,10 +189,7 @@ SPR_vicente_rojo_lluch={
                 idea_token = SPR_vincente_rojo_lluch
                 name = SPR_vincente_rojo_lluch
                 allowed = {
-                    OR = {
-                        NOT = { has_dlc = "La Resistance" }
-
-                    }
+                    NOT = { has_dlc = "La Resistance" }
                     original_tag = SPR
                 }
 
@@ -240,7 +225,6 @@ SPR_vicente_rojo_lluch={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPR_jose_miaja
 			portraits={
@@ -261,10 +245,7 @@ SPR_vicente_rojo_lluch={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPR_jose_miaja
 			portraits={
@@ -356,7 +337,6 @@ SPR_vicente_rojo_lluch={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPR_jose_asensio_torrado
 			portraits={
@@ -377,10 +357,7 @@ SPR_vicente_rojo_lluch={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPR_jose_asensio_torrado
 			portraits={
@@ -465,7 +442,6 @@ SPR_vicente_rojo_lluch={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name = SPR_enrique_lister
 			portraits={
@@ -486,10 +462,7 @@ SPR_vicente_rojo_lluch={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name="Enrique Lister"
 			portraits={
@@ -954,7 +927,6 @@ SPR_vicente_rojo_lluch={
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_emilio_mola
 			portraits={
@@ -970,7 +942,6 @@ SPR_vicente_rojo_lluch={
 				allowed = {
 					has_dlc = "La Resistance"
 					original_tag = SPR
-
 				}
 	
 				visible = {
@@ -1017,10 +988,7 @@ SPR_vicente_rojo_lluch={
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_emilio_mola_vidal
 			portraits={
@@ -1034,10 +1002,7 @@ SPR_vicente_rojo_lluch={
 				idea_token = SPA_emilio_mola_vidal
 				name = SPA_emilio_mola_vidal
 				allowed = {
-					OR = {
-						NOT = { has_dlc = "La Resistance" }
-
-					}
+					NOT = { has_dlc = "La Resistance" }
 					original_tag = SPR
 				}
 				visible = {
@@ -1227,10 +1192,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			ledger = army
 			name = SPA_emilio_esteban_infantes
 			allowed = {
-				OR ={
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 				original_tag = SPR
 			}
 			visible = {
@@ -1253,7 +1215,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_agustin_munoz_grandes
 			portraits={
@@ -1318,10 +1279,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_agustin_munoz_grandes
 			portraits={
@@ -1336,10 +1294,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				ledger = army
 				name = SPA_agustin_munoz_grandes
 				allowed = {
-					OR = {
-						NOT = { has_dlc = "La Resistance" }
-
-					}
+					NOT = { has_dlc = "La Resistance" }
 					original_tag = SPR
 				}
 				visible = {
@@ -1388,7 +1343,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_jose_enrique_varela
 			portraits={
@@ -1404,7 +1358,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				ledger = army
 				allowed = {
 					has_dlc = "La Resistance"
-
 					original_tag = SPR
 				}
 				visible = {
@@ -1469,10 +1422,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_jose_enrique_varela
 			portraits={
@@ -1488,10 +1438,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				ledger = army
 				name = SPA_jose_enrique_varela
 				allowed = {
-					OR = {
-						NOT = { has_dlc = "La Resistance" }
-
-					}
+					NOT = { has_dlc = "La Resistance" }
 					original_tag = SPR
 				}
 				visible = {
@@ -1534,7 +1481,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_miguel_cabanellas
 			portraits={
@@ -1601,10 +1547,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_miguel_cabanellas_ferrer
 			portraits={
@@ -1618,10 +1561,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				idea_token = SPA_miguel_cabanellas_ferrer
 				name = SPA_miguel_cabanellas_ferrer
 				allowed = {
-					OR = {
-						NOT = { has_dlc = "La Resistance" }
-
-					}
+					NOT = { has_dlc = "La Resistance" }
 					original_tag = SPR
 				}
 				visible = {
@@ -1823,7 +1763,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_luis_carrero_blanco
 			portraits={
@@ -1837,7 +1776,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				idea_token = SPA_luis_carrero_blanco
 				allowed = {
 						has_dlc = "La Resistance"
-
 					original_tag = SPR
 				}
 				visible = {
@@ -1866,10 +1804,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_luis_carrero_blanco
 			portraits={
@@ -1883,10 +1818,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				idea_token = SPA_luis_carrero_blanco
 				name = SPA_luis_carrero_blanco
 				allowed = {
-					OR = {
-						NOT = { has_dlc = "La Resistance" }
-
-					}
+					NOT = { has_dlc = "La Resistance" }
 					original_tag = SPR
 				}
 				visible = {
@@ -2051,7 +1983,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			ledger = army
 			allowed = {
 				has_dlc = "La Resistance"
-
 				original_tag = SPR
 			}
 
@@ -2193,7 +2124,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_joaquin_garcia_morato
 			portraits={
@@ -2207,7 +2137,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				ledger = air
 				allowed = {
 					has_dlc = "La Resistance"
-
 					original_tag = SPR
 				}
 				visible = {
@@ -2233,10 +2162,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_joaquin_garcia_morato
 			portraits={
@@ -2285,7 +2211,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			ledger = air
 			allowed = {
 				has_dlc = "La Resistance"
-
 				original_tag = SPR
 			}
 			visible = {
@@ -2323,7 +2248,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			ledger = army
 			allowed = {
 				has_dlc = "La Resistance"
-
 				original_tag = SPR
 			}
 			visible = {
@@ -2359,7 +2283,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			ledger = army
 			allowed = {
 				has_dlc = "La Resistance"
-
 				original_tag = SPR
 			}
 			visible = {
@@ -2396,10 +2319,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 			idea_token = SPR_carlos_masquelet_lacaci
 			name = SPR_carlos_masquelet_lacaci
 			allowed = {
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 				original_tag = SPR
 			}
 			visible = {
@@ -2426,7 +2346,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		instance = {
 			allowed = {
 				has_dlc = "La Resistance"
-
 			}
 			name=SPA_ricardo_rada
 			portraits={
@@ -2441,7 +2360,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				ledger = army
 				allowed = {
 					has_dlc = "La Resistance"
-
 					original_tag = SPR
 				}
 				visible = {
@@ -2467,10 +2385,7 @@ SPA_juan_yague={ # Falangist - DLC tree version
 		}
 		instance = {
 			allowed = {		
-				OR = {
-					NOT = { has_dlc = "La Resistance" }
-
-				}
+				NOT = { has_dlc = "La Resistance" }
 			}
 			name=SPA_ricardo_rada
 			portraits={
@@ -2697,8 +2612,6 @@ SPA_juan_yague={ # Falangist - DLC tree version
 					tag = N56
 				}
 				tag = S56
-				S56 = {
-				}
 			}
 		}
 	}
@@ -5757,5 +5670,76 @@ SPA_juan_yague={ # Falangist - DLC tree version
 				regional_traditionalist_leader 
 			}
 		}
+	}
+
+# --- added from vanilla 1.20 ---
+SPR_anarchist_commune={ # Abstract leader of the anarchist Regional Defense Councils
+		name=SPR_anarchist_commune
+		portraits={
+			civilian={
+				large="GFX_portrait_SPR_anarchist_commune"
+			}
+		}
+		country_leader={
+			ideology=anarchism
+			traits={ our_right_to_survive }
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+SPR_manuel_azana = {
+		instance = {
+			allowed = {
+				has_dlc = "La Resistance"
+			}
+
+			name = SPR_manuel_azana
+
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_Manuel_Azana"
+				}
+			}
+			#country_leader = {
+			#	ideology = conservatism
+			#	traits = { figurehead_president }
+			#	expire = "1965.1.1.1"
+			#	id = -1
+			#}
+		}
+		instance = {
+			allowed = {
+				NOT = { has_dlc = "La Resistance" }
+			}
+
+			name = SPR_manuel_azana
+
+			portraits = {
+				civilian = {
+					large = "GFX_portrait_Manuel_Azana"
+				}
+			}
+			#country_leader = {
+			#	ideology = conservatism
+			#	expire = "1965.1.1.1"
+			#	id = -1
+			#}
+		}
+	}
+
+SPA_karl_pius_von_habsburg = {
+		name = SPA_karl_pius_von_habsburg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SPR_karl_pius_von_habsburg
+			}
+		}
+		#country_leader = {
+		#	ideology = despotism
+		#	traits = { carlist_habsburg_pretender }
+		#	expire="1965.1.1.1"
+		#	id = -1
+		#}
 	}
 }

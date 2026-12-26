@@ -36,12 +36,12 @@ air = {
 
 special_forces = {
     allowed = {
-        always = yes
+    	always = yes
     }
-    name = "special_forces_doctrine_folder"
+    name = "OFFICER_CORP_SPECIAL_FORCES_DOCTRINE"
     ledger = army
-    ledger_gfx = GFX_land_doctrine_folder_icon
-    tab_gfx = GFX_landdoctrine_tab_large
+    ledger_gfx = GFX_special_forces_doctrine_folder_icon
+    tab_gfx = GFX_specialforcesdoctrine_tab_large
     color_frame = 4
-    sound = ui_doctrine_tab_land
+    sound = ui_doctrine_tab_special_forces
 }

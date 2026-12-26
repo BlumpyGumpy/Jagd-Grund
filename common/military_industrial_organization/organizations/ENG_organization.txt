@@ -35,6 +35,7 @@ ENG_vickers_armstrong_eng_organization = {
 	visible = {
 		if = {
 			limit = { FROM = { original_tag = ETH } }
+			FROM = { always = no }
 		}
 	}
 	
@@ -132,9 +133,11 @@ ENG_vauxhall_organization = {
 		}
 		if = {
 			limit = { FROM = { original_tag = ETH } }
+			FROM = { always = no }
 		}
 		if = {
 			limit = { FROM = { original_tag = ETH } }
+			FROM = { always = no }
 		}
 		if = {
 			limit = { FROM = { original_tag = EGY } }
@@ -187,6 +190,7 @@ ENG_harland_wolff_organization = {
 				original_tag = ENG
 				original_tag = IRE
 				original_tag = NIR
+				always = no # focus CEL_develop_ireland is not in the mod
 			}
 			if = {
 				limit = {
@@ -289,6 +293,7 @@ ENG_cammell_laird_organization = {
 			OR = {
 				original_tag = SCO
 				original_tag = ENG
+				always = no # focus CEL_scottish_steel_sector is not in the mod
 			}
 			if = {
 				limit = {
@@ -313,6 +318,7 @@ ENG_cammell_laird_organization = {
 			or = {
 				original_tag = SCO
 				original_tag = ENG
+				always = no # focus CEL_celtic_unification is not in the mod
 			}
 			
 		}
@@ -425,6 +431,7 @@ ENG_john_brown_organization = {
 	visible = {
 		if = {
 			limit = { FROM = { original_tag = ETH } }
+			FROM = { always = no }
 		}
 	}
 	
@@ -812,6 +819,7 @@ ENG_vauxhall_automotive_organization = {
 		}
 		if = {
 			limit = { FROM = { original_tag = ETH } }
+			FROM = { always = no }
 		}	
 	}
 	
@@ -864,4 +872,85 @@ ENG_daimler_company_organization = { #
 			build_cost_ic = -0.05
 		}
 	}	
+}
+
+# --- added from vanilla 1.20 ---
+ENG_crossley_motors_organization = {
+	include = generic_armored_car_organization
+	icon = GFX_idea_ENG_crossley_motors
+	
+	allowed = {	
+		has_dlc = "La Resistance"
+		OR = {
+			tag = ENG 
+			tag = SAF 
+			AND = {
+				tag = HUN
+				has_dlc = "Gotterdammerung"
+			}
+			AND = {
+				tag = EST
+				has_dlc = "No Step Back"
+			}
+			AND = {
+				tag = LAT
+				has_dlc = "No Step Back"
+			}
+			AND = {
+				tag = LIT
+				has_dlc = "No Step Back"
+			}
+			AND = {
+				tag = IRQ
+				has_dlc = "Graveyard of Empires"
+			}
+		}
+	}
+
+	visible = {
+	}
+
+	available = {
+		# When in a Foreign MIO, countries need to be at peace with original country
+		IF = {
+			limit = {
+				FROM = { NOT = { original_tag = ENG } }
+			}
+			FROM = { NOT = { has_war_with = ENG } }
+		}
+
+		IF = { 
+			limit = {
+				FROM = { tag = HUN }
+			}
+			FROM = {
+				wuw_HUN_does_not_have_trianon = yes
+			}
+		}
+
+		IF = { 
+			limit = {
+				FROM = { 
+					OR = {
+						original_tag = EST 
+						original_tag = LAT
+						original_tag = LIT
+					}
+				}
+			}
+			FROM = {
+				has_completed_focus = BALTIC_crossley_motors
+			}
+		}
+
+		IF = {
+			limit = { FROM = { original_tag = IRQ } }
+			FROM = {
+				OR = {
+					has_idea = IRQ_anglo_iraqi_treaty
+					has_idea = IRQ_anglo_iraqi_mutual_defense_agreement
+				}
+			}
+		}
+	}
 }
