@@ -116,6 +116,7 @@ HUN_historical_war_time = {
 		original_tag = HUN
 		HUN_is_on_historical_plan_trigger = yes
 		GER = {
+			has_completed_focus = GER_first_vienna_award
 		}
 	}
 	abort = {

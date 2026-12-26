@@ -1152,4 +1152,26 @@ characters={
 		}		
 	}
 	#Illusive Gentleman auto-generated
+
+# --- added from vanilla 1.20 ---
+SAF_s_p_le_roux={
+		name=SAF_s_p_le_roux
+		portraits={
+			army={
+				small="GFX_idea_SAF_s_p_le_roux" #small="GFX_idea_generic_air_europe_1"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = SAF_s_p_le_roux
+			ledger = air
+			allowed = {
+				original_tag = SAF
+			}
+			traits = {
+				air_warfare_theorist
+			}
+		}		
+	}
 }
