@@ -33,13 +33,93 @@ focus_tree = {
 	}
 
 	focus = {
+		id = SWI_infrastructure_devlopment
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_adressing_the_economic_crisis }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 5
+		y = 1
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_car_factories
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_infrastructure_devlopment }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 2
+		y = 2
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_hydronic_dam_construction
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_infrastructure_devlopment }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 4
+		y = 2
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_railroad_expansion
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_infrastructure_devlopment }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 6
+		y = 2
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_civlian_train_factories
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_railroad_expansion }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 6
+		y = 3
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
 		id = SWI_devalue_the_franc
 		icon = GFX_goal_SWI_pro_helvetia 
 		prerequisite = { focus = SWI_adressing_the_economic_crisis }
 		relative_position_id = SWI_adressing_the_economic_crisis
-		mutually_exclusive = { focus = SWI_adressing_the_economic_crisis }
 
-		x = -1
+
+		x = 1
 		y = 1
 		cost = 10
 		completion_reward = {
@@ -53,9 +133,9 @@ focus_tree = {
 		icon = GFX_goal_SWI_pro_helvetia 
 		prerequisite = { focus = SWI_adressing_the_economic_crisis }
 		relative_position_id = SWI_adressing_the_economic_crisis
-		mutually_exclusive = { focus = SWI_adressing_the_economic_crisis }
 
-		x = 1
+
+		x = -3
 		y = 1
 		cost = 10
 		completion_reward = {
@@ -69,10 +149,487 @@ focus_tree = {
 		icon = GFX_goal_SWI_pro_helvetia 
 		prerequisite = { focus = SWI_adressing_the_economic_crisis }
 		relative_position_id = SWI_adressing_the_economic_crisis
-		mutually_exclusive = { focus = SWI_adressing_the_economic_crisis }
+
+
+		x = -1
+		y = 1
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	
+	focus = {
+		id = SWI_handle_unemployment
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_lower_loan_rates }
+		prerequisite = { focus = SWI_price_control }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
 
 		x = -3
-		y = 1
+		y = 2
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_subsides_to_business
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_lower_loan_rates }
+		prerequisite = { focus = SWI_devalue_the_franc }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 0
+		y = 2
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_the_wahlen_plan
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_rebirth_of_the_swiss_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 6
+		y = 4
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_expand_the_agricultural_base
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_wahlen_plan }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_centralzation_of_the_economy }
+
+		x = 4
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_meadow_to_crop_land
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_new_cultivation_technolgy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 5
+		y = 7
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_reduce_livestock_for_grain
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_expand_the_agricultural_base }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 3
+		y = 6
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_new_cultivation_technolgy
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_expand_the_agricultural_base }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 5
+		y = 6
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_complete_agricultrual_autarky
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_meadow_to_crop_land }
+		prerequisite = { focus = SWI_reduce_livestock_for_grain }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 4
+		y = 8
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_centralzation_of_the_economy
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_wahlen_plan }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_expand_the_agricultural_base }
+
+		x = 8
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_rationing_of_resources
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_centralzation_of_the_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 8
+		y = 6
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_psychological_morale
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_rationing_of_resources }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 7
+		y = 7
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_federal_war_food_office
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_rationing_of_resources }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 9
+		y = 7
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_food_preservation
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_rationing_of_resources }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 11
+		y = 7
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_subterranean_alpine_deposits
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_federal_war_food_office }
+		prerequisite = { focus = SWI_food_preservation }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 10
+		y = 8
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_export_manufactred_goods
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_rebirth_of_the_swiss_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 1
+		y = 4
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_the_rebirth_of_the_swiss_economy
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_subsides_to_business }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 0
+		y = 3
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_expand_the_arms_industry
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_rebirth_of_the_swiss_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -1
+		y = 4
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_export_arms_abroad
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_expand_the_arms_industry }
+		prerequisite = { focus = SWI_export_manufactred_goods }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 0
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_export_luxary_goods
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_expand_the_arms_industry }
+		prerequisite = { focus = SWI_export_manufactred_goods }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = 2
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_bank_for_internatinal_settlements
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_rebirth_of_the_swiss_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_the_swiss_natinal_bank }
+
+
+		x = -7
+		y = 4
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_leverage_the_basel_clearing_house
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_bank_for_internatinal_settlements }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -10
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_gold_custody_from_german_conqured_lands
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_bank_for_internatinal_settlements }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -8
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_safeguard_the_assets_of_exlied_goverments
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_bank_for_internatinal_settlements }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -6
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_central_bank_liquidity_lines
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_safeguard_the_assets_of_exlied_goverments
+		focus = SWI_gold_custody_from_german_conqured_lands }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -7
+		y = 6
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_defend_the_bretton_woods_charter
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_central_bank_liquidity_lines }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -7
+		y = 7
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_the_swiss_natinal_bank
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_rebirth_of_the_swiss_economy }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_bank_for_internatinal_settlements }
+
+
+		x = -3
+		y = 4
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+
+	focus = {
+		id = SWI_the_question_of_the_gold_reserves
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_swiss_natinal_bank }
+		relative_position_id = SWI_adressing_the_economic_crisis
+
+
+		x = -3
+		y = 5
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_trade_gold
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_question_of_the_gold_reserves }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_use_gold_reserves_domestically }
+
+
+
+		x = -4
+		y = 6
+		cost = 10
+		completion_reward = {
+			
+		}
+		search_filters = { FOCUS_FILTER_ECONOMIC }
+	}
+
+	focus = {
+		id = SWI_use_gold_reserves_domestically
+		icon = GFX_goal_SWI_pro_helvetia 
+		prerequisite = { focus = SWI_the_question_of_the_gold_reserves }
+		relative_position_id = SWI_adressing_the_economic_crisis
+		mutually_exclusive = { focus = SWI_trade_gold }
+
+		x = -2
+		y = 6
 		cost = 10
 		completion_reward = {
 			
