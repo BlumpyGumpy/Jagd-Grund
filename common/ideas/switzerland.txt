@@ -37,30 +37,66 @@ ideas = {
 	###############################################################
 	################            FOCUS TREE         ################ 
 	###############################################################
-	SWI_the_great_depression = {
+	SWI_high_unemployment = {
+		allowed = { original_tag = SWI }
+		removal_cost = -1
+		picture = AFG_parliament_building_damaged
+			
+		modifier = { 
+			consumer_goods_factor = 0.10
+			conscription_factor = -0.05
+		}
+	}
+
+	SWI_high_unemployment_1 = {
+		allowed = { original_tag = SWI }
+		removal_cost = -1
+		picture = AFG_parliament_building_damaged
+			
+		modifier = { 
+			consumer_goods_factor = 0.05
+			conscription_factor = -0.05
+		}
+	}
+
+	SWI_export_collapse = {
 		allowed = { original_tag = SWI }
 		removal_cost = -1
 		picture = great_depression
 			
 		modifier = { 
 			political_power_cost = 1
-			consumer_goods_factor = 0.10
-			conscription_factor = -0.05
 			local_resources_factor = -0.10
+		}
+	}
+
+	SWI_export_collapse_1 = {
+		allowed = { original_tag = SWI }
+		removal_cost = -1
+		picture = great_depression
+			
+		modifier = { 
+			political_power_cost = 1
+		}
+	}
+
+	SWI_collapse_of_the_gold_standared = {
+		allowed = { original_tag = SWI }
+		removal_cost = -1
+		picture = generic_devalue_currency
+			
+		modifier = { 
+			consumer_goods_factor = 0.05
 			production_speed_buildings_factor = -0.05
 		}
 	}
 
-	SWI_the_great_depression_1 = {
+	SWI_collapse_of_the_gold_standared_1 = {
 		allowed = { original_tag = SWI }
 		removal_cost = -1
-		picture = great_depression
+		picture = generic_devalue_currency
 			
 		modifier = { 
-			political_power_cost = 1
-			consumer_goods_factor = 0.05
-			conscription_factor = -0.025
-			local_resources_factor = -0.10
 			production_speed_buildings_factor = -0.05
 		}
 	}

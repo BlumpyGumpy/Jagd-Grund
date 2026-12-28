@@ -273,7 +273,9 @@ if = { #########   By Blood Alone Stuff
 	add_ideas = {
 		SWI_swiss_neutral
 		limited_conscription
-		SWI_the_great_depression
+		SWI_high_unemployment
+		SWI_export_collapse
+		SWI_collapse_of_the_gold_standared
 	}
 	
 	set_variable = { SWI_councilor_1 = SWI_johannes_baumann }
